@@ -1,6 +1,5 @@
 
-Conversa com o Gemini
-Crie um README.md em markdown que documente o código HTML fornecido abaixo. O README deve explicar cada linha do código, seu propósito e como ele funciona.
+
 
 
 
